@@ -5,7 +5,8 @@ type: software
 authors:
   - family-names: Patel
     given-names: Suchit Bhai
-    affiliation: "BITS Pilani, Hyderabad Campus"
+    affiliation_1: "BITS Pilani, Hyderabad Campus"
+    affiliation_2: "La Trobe Business School, La Trobe University"
   - family-names: Gupta
     given-names: Manik
     affiliation: "BITS Pilani, Hyderabad Campus"
