@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use EHRForge, please cite it as below."
+title: "EHRForge: a framework for generating and evaluating synthetic electronic health records"
+type: software
+authors:
+  - family-names: Patel
+    given-names: Suchit Bhai
+    affiliation: "BITS Pilani, Hyderabad Campus"
+  - family-names: Gupta
+    given-names: Manik
+    affiliation: "BITS Pilani, Hyderabad Campus"
+  - family-names: Chu
+    given-names: Mei-Tai
+    affiliation: "La Trobe Business School, La Trobe University"
+version: 1.0.0
+date-released: "2026-12-16"
+license: MIT
+repository-code: "https://github.com/<your-account>/EHRForge"   # TODO: set
+# doi: "10.5281/zenodo.XXXXXXX"                                  # TODO: after Zenodo release

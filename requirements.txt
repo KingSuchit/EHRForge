@@ -1,0 +1,15 @@
+# Core app and EHRGen / EHRGen-DP
+streamlit
+pandas
+numpy
+scipy
+scikit-learn
+seaborn
+matplotlib
+# Hand-written neural baselines (GAN, WGAN-GP, VAE)
+torch
+# Optional baselines (install only what you use)
+ctgan          # CTGAN, TVAE
+sdv            # CopulaGAN, Gaussian copula
+synthcity      # TabDDPM, ARF, ADS-GAN, PATE-GAN, PrivBayes
+be-great       # GReaT

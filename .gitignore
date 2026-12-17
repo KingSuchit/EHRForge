@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+*.bak
+*.orig
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+# generated outputs
+generated*/
+plots*/
+baselines_out/
+baselines_eval/
+rigour/
+*_metrics.json
+# real data: never commit credentialed (MIMIC-IV) or raw data
+data/*
+!data/README.md
+Train.csv
+Test.csv
+diabetic_data.csv
+Diabetes130.csv

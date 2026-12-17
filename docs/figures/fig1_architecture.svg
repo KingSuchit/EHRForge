@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1010" viewBox="0 0 1600 1010" font-family="Arial, Liberation Sans, sans-serif" xmlns:c2pa="http://c2pa.org/manifest"><rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#475569"/></marker></defs>
+<text x="800.0" y="39.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">EHRForge: workflow, dataset layer, model registry, guardrails and evaluation suite</text>
+<rect x="40" y="70" width="320" height="150" rx="14" fill="#0f766e" stroke="#115e59" stroke-width="1.5"/>
+<text x="52" y="117.0" font-size="12" font-weight="700" fill="#ffffff">1 · Data &amp; dataset setup</text>
+<text x="52" y="133.0" font-size="11" font-weight="400" fill="#ffffff">Upload CSV (raw UCI file auto-converted)</text>
+<text x="52" y="149.0" font-size="11" font-weight="400" fill="#ffffff">Profile and schema check</text>
+<text x="52" y="165.0" font-size="11" font-weight="400" fill="#ffffff">Choose label, disease tags, outputs,</text>
+<text x="52" y="181.0" font-size="11" font-weight="400" fill="#ffffff">patient ID, sensitive groups, exclusions</text>
+<rect x="440" y="70" width="320" height="150" rx="14" fill="#0f766e" stroke="#115e59" stroke-width="1.5"/>
+<text x="452" y="117.0" font-size="12" font-weight="700" fill="#ffffff">2 · Configure</text>
+<text x="452" y="133.0" font-size="11" font-weight="400" fill="#ffffff">Model, rows, seed, EHRGen profile</text>
+<text x="452" y="149.0" font-size="11" font-weight="400" fill="#ffffff">Privacy budget ε, max rows per patient</text>
+<text x="452" y="165.0" font-size="11" font-weight="400" fill="#ffffff">Value constraints</text>
+<text x="452" y="181.0" font-size="11" font-weight="400" fill="#ffffff">Hold-out fraction</text>
+<rect x="840" y="70" width="320" height="150" rx="14" fill="#0f766e" stroke="#115e59" stroke-width="1.5"/>
+<text x="852" y="117.0" font-size="12" font-weight="700" fill="#ffffff">3 · Generate</text>
+<text x="852" y="133.0" font-size="11" font-weight="400" fill="#ffffff">Patient-disjoint hold-out split</text>
+<text x="852" y="149.0" font-size="11" font-weight="400" fill="#ffffff">Fit on training part only</text>
+<text x="852" y="165.0" font-size="11" font-weight="400" fill="#ffffff">Sample, apply constraints and rules</text>
+<text x="852" y="181.0" font-size="11" font-weight="400" fill="#ffffff">Run the evaluation suite</text>
+<rect x="1240" y="70" width="320" height="150" rx="14" fill="#0f766e" stroke="#115e59" stroke-width="1.5"/>
+<text x="1252" y="125.0" font-size="12" font-weight="700" fill="#ffffff">4 · Review</text>
+<text x="1252" y="141.0" font-size="11" font-weight="400" fill="#ffffff">Scorecard by category</text>
+<text x="1252" y="157.0" font-size="11" font-weight="400" fill="#ffffff">Diagnostic plots, run history</text>
+<text x="1252" y="173.0" font-size="11" font-weight="400" fill="#ffffff">Download table, metrics, setup JSON</text>
+<rect x="40" y="260" width="480" height="300" rx="16" fill="none" stroke="#64748b" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="54" y="282" font-size="13" font-weight="700" fill="#334155">Dataset layer</text>
+<rect x="545" y="260" width="520" height="300" rx="16" fill="none" stroke="#64748b" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="559" y="282" font-size="13" font-weight="700" fill="#334155">Model registry · 16 generators</text>
+<rect x="1090" y="260" width="470" height="300" rx="16" fill="none" stroke="#64748b" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="1104" y="282" font-size="13" font-weight="700" fill="#334155">Guardrails</text>
+<rect x="60" y="295" width="440" height="80" rx="10" fill="#f0fdfa" stroke="#14b8a6" stroke-width="1.5"/>
+<text x="72" y="323.0" font-size="12" font-weight="700" fill="#0f172a">Schema registry</text>
+<text x="72" y="339.0" font-size="11" font-weight="400" fill="#0f172a">mimic_cxr · diabetes130 · custom (RoleSpec, saved as JSON)</text>
+<text x="72" y="355.0" font-size="11" font-weight="400" fill="#0f172a">auto-detected from the CSV header or set in the UI</text>
+<rect x="60" y="385" width="440" height="80" rx="10" fill="#f0fdfa" stroke="#14b8a6" stroke-width="1.5"/>
+<text x="72" y="413.0" font-size="12" font-weight="700" fill="#0f172a">Column roles</text>
+<text x="72" y="429.0" font-size="11" font-weight="400" fill="#0f172a">label · disease tags (blank/0/−1/1) · regression output</text>
+<text x="72" y="445.0" font-size="11" font-weight="400" fill="#0f172a">numeric · categorical · sensitive · patient ID · context</text>
+<rect x="60" y="475" width="440" height="70" rx="10" fill="#f0fdfa" stroke="#14b8a6" stroke-width="1.5"/>
+<text x="72" y="506.0" font-size="12" font-weight="700" fill="#0f172a">Shared preprocessing (Prep)</text>
+<text x="72" y="522.0" font-size="11" font-weight="400" fill="#0f172a">missing → own category / median + flag; inverse transform</text>
+<rect x="565" y="295" width="480" height="70" rx="10" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.5"/>
+<text x="577" y="318.0" font-size="12" font-weight="700" fill="#0f172a">Proposed</text>
+<text x="577" y="334.0" font-size="11" font-weight="400" fill="#0f172a">EHRGen (context copula + boosted label model)</text>
+<text x="577" y="350.0" font-size="11" font-weight="400" fill="#0f172a">EHRGen-DP (pure ε-DP, per-row or per-patient)</text>
+<rect x="565" y="375" width="235" height="80" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="577" y="403.0" font-size="12" font-weight="700" fill="#0f172a">Interpolation / statistical</text>
+<text x="577" y="419.0" font-size="11" font-weight="400" fill="#0f172a">SMOTE-NC</text>
+<text x="577" y="435.0" font-size="11" font-weight="400" fill="#0f172a">SDV Gaussian copula · ARF</text>
+<rect x="810" y="375" width="235" height="80" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="822" y="403.0" font-size="12" font-weight="700" fill="#0f172a">Adversarial / variational</text>
+<text x="822" y="419.0" font-size="11" font-weight="400" fill="#0f172a">GAN · WGAN-GP · VAE</text>
+<text x="822" y="435.0" font-size="11" font-weight="400" fill="#0f172a">CTGAN · TVAE · CopulaGAN</text>
+<rect x="565" y="465" width="235" height="80" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="577" y="493.0" font-size="12" font-weight="700" fill="#0f172a">Diffusion / language model</text>
+<text x="577" y="509.0" font-size="11" font-weight="400" fill="#0f172a">TabDDPM</text>
+<text x="577" y="525.0" font-size="11" font-weight="400" fill="#0f172a">GReaT</text>
+<rect x="810" y="465" width="235" height="80" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="822" y="493.0" font-size="12" font-weight="700" fill="#0f172a">Privacy-oriented baselines</text>
+<text x="822" y="509.0" font-size="11" font-weight="400" fill="#0f172a">ADS-GAN · PATE-GAN</text>
+<text x="822" y="525.0" font-size="11" font-weight="400" fill="#0f172a">PrivBayes</text>
+<rect x="1110" y="295" width="430" height="70" rx="10" fill="#eef2ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="1122" y="326.0" font-size="12" font-weight="700" fill="#0f172a">Constraint engine</text>
+<text x="1122" y="342.0" font-size="11" font-weight="400" fill="#0f172a">ranges and allowed sets: clip, redraw or replace</text>
+<rect x="1110" y="375" width="430" height="80" rx="10" fill="#eef2ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="1122" y="403.0" font-size="12" font-weight="700" fill="#0f172a">Clinical rule engine</text>
+<text x="1122" y="419.0" font-size="11" font-weight="400" fill="#0f172a">generic range / consistency rules + schema rules</text>
+<text x="1122" y="435.0" font-size="11" font-weight="400" fill="#0f172a">per-rule and overall violation rates</text>
+<rect x="1110" y="465" width="430" height="80" rx="10" fill="#eef2ff" stroke="#6366f1" stroke-width="1.5"/>
+<text x="1122" y="493.0" font-size="12" font-weight="700" fill="#0f172a">Privacy ledger (EHRGen-DP)</text>
+<text x="1122" y="509.0" font-size="11" font-weight="400" fill="#0f172a">budget shares per release, basic composition,</text>
+<text x="1122" y="525.0" font-size="11" font-weight="400" fill="#0f172a">per-patient contribution cap</text>
+<rect x="40" y="600" width="1520" height="210" rx="16" fill="none" stroke="#64748b" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="54" y="622" font-size="13" font-weight="700" fill="#334155">Evaluation suite · same code for every model · real hold-out = test data</text>
+<rect x="60" y="640" width="170" height="110" rx="10" fill="#faf5ff" stroke="#a855f7" stroke-width="1.5"/>
+<text x="72" y="683.0" font-size="12" font-weight="700" fill="#0f172a">Statistical similarity</text>
+<text x="72" y="699.0" font-size="11" font-weight="400" fill="#0f172a">KS · χ²</text>
+<text x="72" y="715.0" font-size="11" font-weight="400" fill="#0f172a">entropy · JSD</text>
+<rect x="246" y="640" width="170" height="110" rx="10" fill="#faf5ff" stroke="#a855f7" stroke-width="1.5"/>
+<text x="258" y="683.0" font-size="12" font-weight="700" fill="#0f172a">Structural fidelity</text>
+<text x="258" y="699.0" font-size="11" font-weight="400" fill="#0f172a">CMD · C2ST · MMD</text>
+<text x="258" y="715.0" font-size="11" font-weight="400" fill="#0f172a">finding states</text>
+<rect x="432" y="640" width="170" height="110" rx="10" fill="#faf5ff" stroke="#a855f7" stroke-width="1.5"/>
+<text x="444" y="683.0" font-size="12" font-weight="700" fill="#0f172a">Predictive utility</text>
+<text x="444" y="699.0" font-size="11" font-weight="400" fill="#0f172a">TSTR / TRTS</text>
+<text x="444" y="715.0" font-size="11" font-weight="400" fill="#0f172a">LOS regression</text>
+<rect x="618" y="640" width="170" height="110" rx="10" fill="#faf5ff" stroke="#a855f7" stroke-width="1.5"/>
+<text x="630" y="683.0" font-size="12" font-weight="700" fill="#0f172a">Time-to-event</text>
+<text x="630" y="699.0" font-size="11" font-weight="400" fill="#0f172a">RMST · log-rank</text>
+<text x="630" y="715.0" font-size="11" font-weight="400" fill="#0f172a">C-index</text>
+<rect x="804" y="640" width="170" height="110" rx="10" fill="#faf5ff" stroke="#a855f7" stroke-width="1.5"/>
+<text x="816" y="683.0" font-size="12" font-weight="700" fill="#0f172a">Fairness</text>
+<text x="816" y="699.0" font-size="11" font-weight="400" fill="#0f172a">parity preservation</text>
+<text x="816" y="715.0" font-size="11" font-weight="400" fill="#0f172a">worst-group AUC</text>
+<rect x="990" y="640" width="170" height="110" rx="10" fill="#faf5ff" stroke="#a855f7" stroke-width="1.5"/>
+<text x="1002" y="683.0" font-size="12" font-weight="700" fill="#0f172a">Privacy</text>
+<text x="1002" y="699.0" font-size="11" font-weight="400" fill="#0f172a">DCR · NNDR</text>
+<text x="1002" y="715.0" font-size="11" font-weight="400" fill="#0f172a">near-duplicates · MIA</text>
+<rect x="1176" y="640" width="170" height="110" rx="10" fill="#faf5ff" stroke="#a855f7" stroke-width="1.5"/>
+<text x="1188" y="683.0" font-size="12" font-weight="700" fill="#0f172a">Clinical validity</text>
+<text x="1188" y="699.0" font-size="11" font-weight="400" fill="#0f172a">rule violations</text>
+<text x="1188" y="715.0" font-size="11" font-weight="400" fill="#0f172a">per rule and overall</text>
+<rect x="1362" y="640" width="170" height="110" rx="10" fill="#faf5ff" stroke="#a855f7" stroke-width="1.5"/>
+<text x="1374" y="683.0" font-size="12" font-weight="700" fill="#0f172a">Rare subgroups</text>
+<text x="1374" y="699.0" font-size="11" font-weight="400" fill="#0f172a">rare findings</text>
+<text x="1374" y="715.0" font-size="11" font-weight="400" fill="#0f172a">rare category levels</text>
+<text x="800.0" y="786.0" text-anchor="middle" font-size="12" font-weight="400" fill="#0f172a">Patient-disjoint when a patient ID is set; the generator never sees the hold-out rows. Diagnostics are empirical and are not privacy guarantees.</text>
+<rect x="40" y="850" width="355" height="80" rx="10" fill="#fff7ed" stroke="#f59e0b" stroke-width="1.5"/>
+<text x="52" y="886.0" font-size="12" font-weight="700" fill="#0f172a">Synthetic table</text>
+<text x="52" y="902.0" font-size="11" font-weight="400" fill="#0f172a">CSV download</text>
+<rect x="425" y="850" width="355" height="80" rx="10" fill="#fff7ed" stroke="#f59e0b" stroke-width="1.5"/>
+<text x="437" y="886.0" font-size="12" font-weight="700" fill="#0f172a">Metrics</text>
+<text x="437" y="902.0" font-size="11" font-weight="400" fill="#0f172a">JSON with dataset roles and protocol</text>
+<rect x="810" y="850" width="355" height="80" rx="10" fill="#fff7ed" stroke="#f59e0b" stroke-width="1.5"/>
+<text x="822" y="886.0" font-size="12" font-weight="700" fill="#0f172a">Run history</text>
+<text x="822" y="902.0" font-size="11" font-weight="400" fill="#0f172a">side-by-side comparison</text>
+<rect x="1195" y="850" width="355" height="80" rx="10" fill="#fff7ed" stroke="#f59e0b" stroke-width="1.5"/>
+<text x="1207" y="886.0" font-size="12" font-weight="700" fill="#0f172a">Setup</text>
+<text x="1207" y="902.0" font-size="11" font-weight="400" fill="#0f172a">JSON; re-load or reuse in the CLI</text>
+<text x="800.0" y="965.0" text-anchor="middle" font-size="12" font-weight="400" fill="#0f172a">Add a model: one function and two registry entries (baselines.py, app.py) · add a dataset: one schema entry or the Dataset setup panel</text>
+<path d="M360,145.0 L440,145.0" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<path d="M760,145.0 L840,145.0" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<path d="M1160,145.0 L1240,145.0" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<path d="M200.0,220 L200.0,240.0 L280.0,240.0 L280.0,260" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<path d="M600.0,220 L600.0,240.0 L805.0,240.0 L805.0,260" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<path d="M1000.0,220 L1000.0,240.0 L1325.0,240.0 L1325.0,260" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<path d="M520,410.0 L545,410.0" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<path d="M1065,410.0 L1090,410.0" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<path d="M805.0,560 L805.0,580.0 L800.0,580.0 L800.0,600" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<path d="M800.0,810 L800.0,830.0 L602.5,830.0 L602.5,850" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo2YjMzM2FmNy04YWVjLTQ4MDAtYjM3ZC02ZTRjMDQxY2M5ZDkAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaHK529BgVnl1dPy7PZUna90AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoxODMwYWZjZC05ZTU5LTQ4ZGYtYTc1Mi1hNjUxOTQzZDE5ZDZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoiJZaOHBt3hOtR/0izpOzpQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg03oa/nmUAolHXmlByk+BVOf8OFP2wEe0XtFiEFNSMvmkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaDrhEorZZmWfMxLIFvOOTzYAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIFqti7a2Ym8VcGXPzGJW8SZ+q+eHRs++/HrGay3JaQ5oZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTjyZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjZiMzMzYWY3LThhZWMtNDgwMC1iMzdkLTZlNGMwNDFjYzlkOS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmMyMTM3MDQ3LTBjNWQtNDM5OS1hYTdhLTAyMzk4ZTMwYzliZXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDTehr+eZQCiUdeaUHKT4FU5/w4U/bAR7Re0WIQU1Iy+aJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggVNI4mapIFtI/MExv8vfFPQKU2N7+FtaJNLF7eIiCoZqiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg3ce2vrlX9WNIn52khhDhBzW0IAGw4YOjVgGzInIbGs90Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQBq9v7KM5hAoNDJ9L0p9LdOGRT164SG8DuPsyt9fXLeSEtFvEz7B2TBpvgOa4hUXJSQ3bTGiOR9dibr2YHcgUz8=</c2pa:manifest></metadata></svg>
